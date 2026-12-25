@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>CFBundleExecutable</key><string>LumaLink</string>
+<key>CFBundleName</key><string>LumaLink</string>
+<key>CFBundleIdentifier</key><string>local.lumalink.desktop</string>
+<key>CFBundleIconFile</key><string>LumaLink</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSBonjourServices</key><array><string>_lumalink._tcp</string></array>
+<key>NSLocalNetworkUsageDescription</key><string>Find nearby displays and stream an encrypted desktop between your Macs.</string>
+<key>NSScreenCaptureUsageDescription</key><string>Send the selected desktop to your paired display.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Share system audio when sound forwarding is enabled.</string>
+</dict>
+</plist>

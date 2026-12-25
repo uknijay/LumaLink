@@ -1,0 +1,16 @@
+name: macOS verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - run: swift test
+      - run: scripts/package.sh
+      - uses: actions/upload-artifact@v5
+        with:
+          name: LumaLink-universal
+          path: dist/LumaLink-universal.zip
